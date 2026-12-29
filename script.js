@@ -15,3 +15,13 @@ let expenses = [
   }
 ];
 
+function totalExpenses(expenses) {
+  return expenses[0].amount + expenses[1].amount + expenses[2].amount;
+}
+
+function balance(income) {
+  return income - totalExpenses(expenses);
+}
+const result = balance(income);
+
+console.log(result);
